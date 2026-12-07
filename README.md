@@ -4,12 +4,12 @@
 ### Java · DSA · Salesforce · Software Development
 
 <p>
-  <a href="https://share.google/kYig9lbAVXCT9cJTU"><img src="https://img.shields.io/badge/Resume-4285F4?style=flat-square&logo=googledocs&logoColor=white" alt="Resume"/></a>
   <a href="https://www.linkedin.com/in/tushar-makode-57087b376"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.salesforce.com/trailblazer/g531a7e4s3y940xsnd"><img src="https://img.shields.io/badge/Trailhead-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce Trailhead"/></a>
   <a href="https://leetcode.com/u/tushar_makode_02/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <a href="https://www.geeksforgeeks.org/profile/makodetu8uqs"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
   <a href="https://www.hackerrank.com/profile/makodetushar02"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank"/></a>
+  <a href="https://share.google/kYig9lbAVXCT9cJTU"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef"/></a>
 </p>
 
 </div>
